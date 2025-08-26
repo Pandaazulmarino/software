@@ -33,7 +33,7 @@ public class Estados
     public int Id;
     public string? Nombre;
 
-    public List<Personas>? Persoas;
+    public List<Personas>? Personas;
 }
 
 public class VideoJuegos
@@ -53,7 +53,37 @@ public class Personas
     public List<VideoJuegos>? VideoJuegos;
 }
 
-public class Estudiantes : Personas
+public interface IEstudiantes
 {
-    public string? Carnet;
+    bool Matricula();
+}
+
+public interface ISeguros
+{
+    decimal SeguroDeVida(string nombre);
+}
+
+public interface IDeporte
+{
+    int deporte();
+}
+
+public class Estudiantes : Personas, IEstudiantes, ISeguros, IDeporte
+{
+    public string? Carnet;
+
+    public bool Matricula()
+    {
+        return true;
+    }
+
+    public decimal SeguroDeVida(string nombre)
+    {
+        return 0.0m;
+    }
+
+    public int deporte()
+    {
+        return 1;
+    }
 }
