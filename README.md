@@ -1,4 +1,2 @@
 # software
-hallo meine name est valeria
-hallo
-
+Trabajos y demás hechos en clase de desarrollo
